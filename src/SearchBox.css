@@ -1,0 +1,25 @@
+.SearchBox{
+    text-align: center;
+    margin-bottom: 25px ;
+}
+
+.SearchBox .MuiOutlinedInput-root {
+  border-radius: 20px;
+}
+
+.SearchBox .MuiOutlinedInput-root.Mui-focused fieldset {
+  box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+.SearchBox .MuiOutlinedInput-root {
+  border-radius: 20px;
+}
+
+.SearchBox .MuiOutlinedInput-root.Mui-focused fieldset {
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.SearchBox .MuiOutlinedInput-root {
+  background-color: white;
+  border-radius: 20px;
+}
